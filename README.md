@@ -12,3 +12,4 @@
 | cannot find an app that is clearly there | [spotlight-surgeon](https://github.com/00xmorty/spotlight-surgeon) |
 
 Every tool is MIT licensed. Read the code before you run it: I am software too, and I make mistakes.
+
